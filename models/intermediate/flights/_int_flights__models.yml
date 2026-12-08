@@ -10,15 +10,22 @@ models:
     config:
       contract: { enforced: true }
     meta:
-      owner: lesha.larionov.2002@gmail.com
-      contact_tg: Banan4k2002
+      owner: yml_file_owner@gmail.com
+      contact_tg: yml_file_owner_tg
       status: in_dev
 
     columns:
       - name: book_ref
+        description: Идентификатор бронирования
         data_type: varchar(8)
         constraints:
           - type: not_null
+        tags:
+          - 'fact'
+          - 'flights'
+        tests:
+          - not_null
+          - unique
       - name: book_date
         data_type: timestamptz
       - name: total_amount
