@@ -1,4 +1,9 @@
-{{ config(materialized = 'table') }}
+{{
+    config(
+        materialized = 'table',
+        tags = ['bookings']
+    )
+}}
 select
     book_ref,
     book_date,
