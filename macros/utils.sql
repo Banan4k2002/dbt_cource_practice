@@ -39,7 +39,7 @@
                 )
         )
         select
-            'DROP ' || RELATION_TYPE || ' ' || RELATION_NAME || ';' as DROP_COMMANDS
+            'DROP ' || RELATION_TYPE || ' IF EXISTS ' || RELATION_NAME || ' CASCADE;' as DROP_COMMANDS
         from MODELS_TO_DROP;
     {% endset %}
 

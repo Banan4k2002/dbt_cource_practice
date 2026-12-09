@@ -3,3 +3,5 @@ packages:
     version: 1.4.2
   - package: dbt-labs/codegen
     version: 0.14.1
+  - package: Datavault-UK/automate_dv
+    version: 0.12.0
