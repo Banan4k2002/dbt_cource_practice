@@ -16,14 +16,14 @@ where 1 = 1
 {% endif %}
 -- {{ invocation_args_dict }}
 
-{% if execute %}
-
-{% for node in graph.nodes.values() -%}
-    {%- if node.resource_type in ['model', 'seed'] %}
-        -- {{ node.name }}
-        -- {{ node.depends_on }}
-        -- ---------------
-    {%- endif -%}
-{%- endfor -%}
-
-{% endif %}
+{#{% if execute %}#}
+{##}
+{#{% for node in graph.nodes.values() -%}#}
+{#    {%- if node.resource_type in ['model', 'seed'] %}#}
+{#        -- {{ node.name }}#}
+{#        -- {{ node.depends_on }}#}
+{#        -- ---------------#}
+{#    {%- endif -%}#}
+{#{%- endfor -%}#}
+{##}
+{#{% endif %}#}
